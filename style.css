@@ -1,0 +1,12 @@
+body {font-family: Arial, sans-serif; margin: 0; background: #0a0a0a; color: #e0e0e0;}
+header {background: #003300; color: white; text-align: center; padding: 20px;}
+nav a {margin: 0 10px; color: #a8ffa8; text-decoration: none;}
+nav a:hover {text-decoration: underline;}
+section {padding: 40px 20px; max-width: 900px; margin: auto;}
+#hero img {width: 100%; border-radius: 10px;}
+.card {background: #222; padding: 20px; margin: 10px; border-radius: 8px;}
+footer {text-align: center; padding: 20px; background: #001a00;}
+.galeri-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;}
+.galeri-grid img {width: 100%; border-radius: 8px;}
+button {background: #006600; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer;}
+button:hover {background: #009900;}
